@@ -52,21 +52,21 @@
 ## 安装
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File setup_env.ps1
 ```
 
 ## 启动
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File run_app.ps1
 ```
 
 也可以直接使用：
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 .\.venv\Scripts\python app.py
 ```
 
@@ -75,14 +75,14 @@ cd c:\Users\年华\.ssh\fanqie_uploader
 目录版（更稳定）：
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File build_exe.ps1
 ```
 
 单文件版（体积更大，启动更慢）：
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File build_exe.ps1 -OneFile
 ```
 
@@ -96,7 +96,7 @@ powershell -ExecutionPolicy Bypass -File build_exe.ps1 -OneFile
 先安装 Inno Setup 6（包含 `ISCC.exe`），然后执行：
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File build_installer.ps1
 ```
 
@@ -109,7 +109,7 @@ powershell -ExecutionPolicy Bypass -File build_installer.ps1
 示例：连续 5 轮执行“编译 + 单测 + EXE + 安装包”
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File continuous_polish.ps1 -LoopCount 5 -BuildExe -BuildInstaller
 ```
 
@@ -120,7 +120,7 @@ powershell -ExecutionPolicy Bypass -File continuous_polish.ps1 -LoopCount 5 -Bui
 该命令会自动执行：编译、单测、EXE 构建、安装包构建、静默安装、安装后启动冒烟测试。
 
 ```powershell
-cd c:\Users\年华\.ssh\fanqie_uploader
+cd <项目目录>
 powershell -ExecutionPolicy Bypass -File verify_release.ps1 -Version 0.2.0
 ```
 
