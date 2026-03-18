@@ -15,6 +15,7 @@
 - 作者：年华
 - 当前版本：0.2.0
 - 开源协议：MIT（见 `LICENSE`）
+- GitHub 仓库：https://github.com/nianhua666/fanqie-novel-auto-uploader
 
 ## 主要功能
 
